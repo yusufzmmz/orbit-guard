@@ -1,0 +1,17 @@
+{
+  "name": "orbit-guard",
+  "version": "0.1.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/policy.test.js",
+    "demo": "node src/demo.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@stellar/stellar-sdk": "^13.3.0"
+  },
+  "type": "module"
+}

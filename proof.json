@@ -1,0 +1,20 @@
+{
+  "agent": "GBJQ3VK6WAGH7QJCGKDJ4J5RSSFK5JFXDX25Z5X574OMMABI6P6J6U4W",
+  "provider": "GCSBN4UUPDAQO6L22FSKZQJFB6OZIGFWF2ZXFSRTHQNRCQUTYK7DWDML",
+  "payments": [
+    {
+      "amount": "3",
+      "invoiceId": "api-call-001",
+      "escrow": false,
+      "hash": "fd228362aaabedfaec3d3ef8831d0136fadbfbb06d39ded3caa72bf0e89094bb",
+      "ledger": 6311883
+    },
+    {
+      "amount": "8",
+      "invoiceId": "dataset-002",
+      "escrow": true,
+      "hash": "4c07a636999cf7bf72c063462fbb1fbfad1b87b65d3f62a2a86f18effa187f89",
+      "ledger": 6311884
+    }
+  ]
+}
